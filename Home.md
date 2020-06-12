@@ -7,6 +7,10 @@ O projeto tem como objetivo o desenvolvimento de um portal que permita aos seus 
 * Classificar / Comentar 
 * Inserir / Remover (Sugeito a aprovação posterior)
 
+O intuito deste portal, é oferecer uma plataforma informativa relativa à higiene e segurança dos espaços que o utilizador pretenda frequentar.
+
+A informação aqui presente é um produto de uma contribuição comunitária, no entanto poderá ser gerida por um administrador.
+
 ***
 
 Pretende-se fazer aplicação das tecnologias utilizadas nas aulas da disciplina, nomeadamente:
