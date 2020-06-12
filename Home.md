@@ -1,13 +1,11 @@
 # Portal de Rating de estabelecimentos de acesso publico.
 
-O projeto tem como objetivo o desenvolvimento de um portal que permita aos seus utilizadores:
+O projeto tem como objetivo o desenvolvimento de um portal que permita aos seus utilizadores as seguintes funcionalidades associadas a estabelecimentos de acesso público:
 
 * Procurar
 * Listar
-* Classificar
-* Inserir (Sugeito a aprovação posterior)
-
-Estabelecimentos comerciais 
+* Classificar / Comentar 
+* Inserir / Remover (Sugeito a aprovação posterior)
 
 ***
 
