@@ -9,6 +9,8 @@ O projeto tem como objetivo o desenvolvimento de um portal que permita aos seus 
 
 Estabelecimentos comerciais 
 
+***
+
 Pretende-se fazer aplicação das tecnologias utilizadas nas aulas da disciplina, nomeadamente:
 
 * BD - MySQL
